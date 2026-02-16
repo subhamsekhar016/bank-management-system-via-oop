@@ -4,7 +4,6 @@
 
 ---
 
-# 🏦✨ **BANK ACCOUNT MANAGEMENT SYSTEM** ✨🏦
 
 ---
 
